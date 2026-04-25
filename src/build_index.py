@@ -1,3 +1,5 @@
+"""Build the vector index — Student: Samuel Owusu Asante | Roll: 10211100307 | CS4241"""
+
 import pickle
 from src.config import CHUNKS_A, VECTOR_INDEX_PATH
 from src.embedding import EmbeddingPipeline

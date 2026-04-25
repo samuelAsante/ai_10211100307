@@ -1,3 +1,4 @@
+"""config.py — Student: Samuel Owusu Asante | Roll: 10211100307 | CS4241"""
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
